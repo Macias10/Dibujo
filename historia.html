@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Historia del Dibujo Técnico bajo normas ISO 128, DIN 199 y UNE-EN ISO 5457: de Egipto y Grecia al Renacimiento, Gaspard Monge y la Era CAD/BIM.">
-  <meta name="keywords" content="historia dibujo técnico, Euclides, Leonardo da Vinci, Gaspard Monge, CAD, BIM, TRAZO.DT">
+  <meta name="description" content="Historia del Dibujo Técnico bajo normas ISO 128, DIN 199 y UNE-EN ISO 5457: de Egipto y Grecia al Renacimiento, Gaspard Monge, la normalización DIN/ISO y la Era CAD/BIM.">
+  <meta name="keywords" content="historia dibujo técnico, Euclides, Leonardo da Vinci, Gaspard Monge, DIN, ISO, CAD, BIM, TRAZO.DT">
   <title>Historia del Dibujo Técnico // TRAZO.DT</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,11 +74,12 @@
           </nav>
           <h1 class="page-banner__title">Del Arte Clásico a la Ingeniería Moderna</h1>
           <p class="page-banner__desc">
-            Recorrido cronológico por los hitos que transformaron la proporción geométrica y el boceto en el sistema científico de planos normalizados.
+            Recorrido cronológico por las cinco etapas que transformaron la geometría antigua y el boceto renacentista en el lenguaje normalizado de la industria contemporánea.
           </p>
           <div class="page-banner__stats font-mono">
-            <span class="banner-chip">4 ERAS FUNDAMENTALES</span>
+            <span class="banner-chip">5 ETAPAS HISTÓRICAS</span>
             <span class="banner-chip">3000 a.C. — PRESENTE</span>
+            <span class="banner-chip">INSTRUMENTOS Y NORMAS</span>
           </div>
         </div>
 
@@ -96,10 +97,10 @@
     <section class="section">
       <div class="container">
         <header class="section-header reveal">
-          <span class="section-header__tag font-mono">CRONOLOGÍA INTERACTIVA // SELECCIONA UN HITO</span>
-          <h2 class="section-header__title">Cuatro Etapas Decisivas</h2>
+          <span class="section-header__tag font-mono">CRONOLOGÍA INTERACTIVA // 5 HITOS CLAVE</span>
+          <h2 class="section-header__title">Cinco Etapas Decisivas</h2>
           <p class="section-header__desc">
-            Selecciona cada periodo histórico para inspeccionar su diagrama geométrico, referentes y aportación directa al dibujo técnico.
+            Selecciona cada periodo para inspeccionar su diagrama geométrico, figuras referentes y aportación directa al dibujo técnico actual.
           </p>
         </header>
 
@@ -115,11 +116,15 @@
             </button>
             <button type="button" class="timeline-step" role="tab" aria-selected="false" data-era="2">
               <span class="timeline-step__year font-mono">1795 – S. XIX</span>
-              <span class="timeline-step__label">03. Revolución Industrial</span>
+              <span class="timeline-step__label">03. Rev. Industrial</span>
             </button>
             <button type="button" class="timeline-step" role="tab" aria-selected="false" data-era="3">
+              <span class="timeline-step__year font-mono">1917 – 1950</span>
+              <span class="timeline-step__label">04. Normalización</span>
+            </button>
+            <button type="button" class="timeline-step" role="tab" aria-selected="false" data-era="4">
               <span class="timeline-step__year font-mono">1960 – Actualidad</span>
-              <span class="timeline-step__label">04. Era Digital (CAD/BIM)</span>
+              <span class="timeline-step__label">05. Era Digital</span>
             </button>
           </div>
 
@@ -133,23 +138,23 @@
               </div>
               <h3>Cánones, Geometría Euclidiana y Proporción</h3>
               <p>
-                Los constructores egipcios empleaban retículas modulares y planos en papiro. En Grecia, <strong>Euclides</strong> sistematizó en <em>Los Elementos</em> los postulados de regla y compás, mientras <strong>Vitruvio</strong> documentó plantas y alzados.
+                Los constructores egipcios empleaban retículas modulares y planos en papiro. En Grecia, <strong>Euclides</strong> sistematizó en <em>Los Elementos</em> la geometría de regla y compás, mientras <strong>Vitruvio</strong> documentó plantas y alzados.
               </p>
               <div class="era-card__tags font-mono">
                 <span>Regla y compás</span>
-                <span>Proporción áurea</span>
-                <span>Papiro de Turín</span>
+                <span>Triángulo 3-4-5</span>
+                <span>Vitruvio</span>
               </div>
             </article>
 
-            <article class="era-card reveal" data-delay="60" data-era-card="1">
+            <article class="era-card reveal" data-delay="50" data-era-card="1">
               <div class="era-card__head">
                 <span class="era-card__num font-mono">02</span>
                 <span class="era-card__date font-mono">RENACIMIENTO &middot; S. XV–XVI</span>
               </div>
               <h3>Perspectiva Cónica y Códices de Ingeniería</h3>
               <p>
-                <strong>Filippo Brunelleschi</strong> formuló la perspectiva cónica, <strong>Durero</strong> publicó tratados geométricos y <strong>Leonardo da Vinci</strong> unió arte y técnica en despieces anatómicos, engranajes y máquinas.
+                <strong>Filippo Brunelleschi</strong> formuló la perspectiva cónica, <strong>Durero</strong> publicó tratados de proyección y <strong>Leonardo da Vinci</strong> unió arte y técnica en cortes y despieces de máquinas.
               </p>
               <div class="era-card__tags font-mono">
                 <span>Punto de fuga</span>
@@ -158,30 +163,46 @@
               </div>
             </article>
 
-            <article class="era-card reveal" data-delay="120" data-era-card="2">
+            <article class="era-card reveal" data-delay="100" data-era-card="2">
               <div class="era-card__head">
                 <span class="era-card__num font-mono">03</span>
                 <span class="era-card__date font-mono">REVOLUCIÓN INDUSTRIAL &middot; 1795</span>
               </div>
               <h3>Gaspard Monge y la Geometría Descriptiva</h3>
               <p>
-                <strong>Gaspard Monge</strong> codificó el <em>sistema diédrico</em> (vistas ortogonales sobre planos perpendiculares). Esto permitió fabricar piezas intercambiables en serie e impulsó los planos cianotipo.
+                <strong>Gaspard Monge</strong> codificó el <em>sistema diédrico</em> (vistas ortogonales sobre planos perpendiculares). Esto hizo posible la fabricación en serie y la reproducción en planos cianotipo.
               </p>
               <div class="era-card__tags font-mono">
                 <span>Sistema Diédrico</span>
                 <span>Vistas ortogonales</span>
-                <span>Blueprints</span>
+                <span>Cianotipo</span>
               </div>
             </article>
 
-            <article class="era-card reveal" data-delay="180" data-era-card="3">
+            <article class="era-card reveal" data-delay="150" data-era-card="3">
               <div class="era-card__head">
                 <span class="era-card__num font-mono">04</span>
+                <span class="era-card__date font-mono">NORMALIZACIÓN &middot; 1917–1950</span>
+              </div>
+              <h3>Estándares DIN e ISO y Formatos Serie A</h3>
+              <p>
+                La creación del comité <strong>DIN</strong> (1917) y de la organización <strong>ISO</strong> (1947) estableció formatos con proporción √2, grosores de trazo normalizados y sistemas de tolerancias universales.
+              </p>
+              <div class="era-card__tags font-mono">
+                <span>Serie A0–A4</span>
+                <span>ISO 128 / DIN</span>
+                <span>Tolerancias</span>
+              </div>
+            </article>
+
+            <article class="era-card era-card--wide reveal" data-delay="200" data-era-card="4">
+              <div class="era-card__head">
+                <span class="era-card__num font-mono">05</span>
                 <span class="era-card__date font-mono">ERA DIGITAL &middot; CAD / BIM</span>
               </div>
-              <h3>Del Restirador al Diseño Asistido 2D/3D</h3>
+              <h3>Del Restirador al Modelado Paramétrico 3D</h3>
               <p>
-                Desde <em>Sketchpad</em> (1963) hasta los entornos <strong>CAD</strong> y <strong>BIM</strong> actuales, el estilógrafo cedió paso al modelado paramétrico, las tolerancias asociativas y los gemelos digitales.
+                Desde <em>Sketchpad</em> (1963) hasta los entornos <strong>CAD</strong> y <strong>BIM</strong> actuales, el estilógrafo cedió paso al modelado asociativo, la fabricación CNC y los gemelos digitales.
               </p>
               <div class="era-card__tags font-mono">
                 <span>CAD Paramétrico</span>
@@ -194,8 +215,71 @@
       </div>
     </section>
 
-    <!-- COMPARATIVA ARTE VS TÉCNICA -->
+    <!-- EVOLUCIÓN DE LOS INSTRUMENTOS DE DIBUJO -->
     <section class="section section--tinted">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag font-mono">TECNOLOGÍA DEL TRAZO // EVOLUCIÓN MATERIAL</span>
+          <h2 class="section-header__title">De los Instrumentos Clásicos al Entorno Digital</h2>
+          <p class="section-header__desc">
+            La precisión del dibujo técnico evolucionó junto a sus herramientas: cada salto instrumental multiplicó la exactitud y velocidad de documentación.
+          </p>
+        </header>
+
+        <div class="standards-grid">
+          <article class="standard-box reveal">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 3L5 21M12 3l7 18M7.5 14h9"/>
+                <circle cx="12" cy="3" r="1.5" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">ETAPA 01 // CLÁSICA</span>
+            <h3>Compás y Regla</h3>
+            <p class="plan-card__excerpt">Trazado euclidiano de circunferencias, mediatrices y polígonos regulares sin escala graduada.</p>
+          </article>
+
+          <article class="standard-box reveal" data-delay="60">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M4 20L20 4v16H4z"/>
+                <path d="M9 15h6v-6" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">ETAPA 02 // ESCUADRAS</span>
+            <h3>Escuadra, Cartabón y Regla T</h3>
+            <p class="plan-card__excerpt">Paralelismo rápido y trazado exacto de ángulos a 30°, 45°, 60° y 90° sobre tablero inclinado.</p>
+          </article>
+
+          <article class="standard-box reveal" data-delay="120">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M18 4l2 2-11 11-3 1 1-3L18 4z"/>
+                <path d="M15 7l2 2" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">ETAPA 03 // TINTA TÉCNICA</span>
+            <h3>Estilógrafo y Tecnígrafo</h3>
+            <p class="plan-card__excerpt">Puntas calibradas (0.18 a 0.7 mm) sobre papel vegetal para cumplir la jerarquía de grosores ISO 128.</p>
+          </article>
+
+          <article class="standard-box reveal" data-delay="180">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="4" width="18" height="12" rx="1"/>
+                <path d="M8 20h8M12 16v4" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">ETAPA 04 // DIGITAL</span>
+            <h3>CAD Paramétrico y BIM</h3>
+            <p class="plan-card__excerpt">Vistas diédricas generadas automáticamente desde sólidos 3D con cotas asociativas y control de versiones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARATIVA ARTE VS TÉCNICA -->
+    <section class="section">
       <div class="container">
         <header class="section-header reveal">
           <span class="section-header__tag font-mono">ANÁLISIS CONCEPTUAL // CONVERGENCIA GRÁFICA</span>

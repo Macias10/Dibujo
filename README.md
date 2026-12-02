@@ -26,7 +26,7 @@ El sitio ha sido reconstruido con una estética sobria, editorial y arquitectón
 | Módulo | Archivo | Contenido y Funcionalidad |
 |--------|---------|---------------------------|
 | **01. Inicio** | `index.html` | Lámina principal con **Tablero de Precisión Interactivo** (alternancia Trazado SVG / Lámina Studio, capas de líneas auxiliares y cotas, repetición de trazado), 3 pilares fundamentales y acceso a los módulos. |
-| **02. Historia** | `historia.html` | **Línea de tiempo interactiva** en 4 etapas (Antigüedad, Renacimiento, Revolución Industrial, Era Digital CAD/BIM) con diagramas SVG dinámicos y comparativa entre dibujo artístico y técnico. |
+| **02. Historia** | `historia.html` | **Línea de tiempo interactiva** en 5 etapas (Antigüedad, Renacimiento, Revolución Industrial, Normalización DIN/ISO, Era Digital CAD/BIM) con diagramas SVG dinámicos, evolución de instrumentos de dibujo y comparativa entre dibujo artístico y técnico. |
 | **03. Galería** | `galeria.html` | **Archivo técnico filtrable** de 14 láminas (Vistas Ortogonales, Perspectiva Isométrica, Cortes y Secciones, Arquitectura), **Visor Lightbox** con cajetín normalizado y modo negativo, más el **Alfabeto de Líneas (ISO 128-20)**. |
 | **04. Aplicaciones** | `aplicaciones.html` | **Explorador interactivo por disciplina** (Arquitectura/BIM, Mecánica/GD&T, Civil/Topografía, Electrónica/PCB, Diseño de Producto) con esquemas SVG y matriz comparativa de escalas. |
 

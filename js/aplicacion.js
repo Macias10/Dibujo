@@ -13,10 +13,10 @@
       id: 0,
       badge: 'HITO 01 // 3000 a.C. – II d.C.',
       title: 'Antigüedad: Cánones Egipcios y Geometría Euclidiana',
-      desc: 'Las primeras civilizaciones resolvieron el trazo arquitectónico mediante cuadrículas modulares, plomadas y cuerdas anudadas (triángulo 3-4-5). En Grecia, Euclides formalizó la geometría deductiva y Marco Vitruvio describió las vistas en planta (ichnographia) y alzado (orthographia).',
-      figure: 'Euclides y Vitruvio',
-      contribution: 'Regla, compás y retícula modular',
-      caption: 'Esquema de proporción clásica y triángulo egipcio 3-4-5',
+      desc: 'Las primeras civilizaciones resolvieron el trazo arquitectónico mediante cuadrículas modulares, plomadas y cuerdas anudadas (triángulo egipcio 3-4-5). En Mesopotamia se tallaron planos en tablillas de arcilla, y en Grecia Euclides formalizó la geometría deductiva mientras Marco Vitruvio definió planta (ichnographia) y alzado (orthographia).',
+      figure: 'Imhotep, Euclides y Vitruvio',
+      contribution: 'Regla, compás, retícula modular y tratado arquitectónico',
+      caption: 'Esquema de proporción clásica y triángulo rectángulo 3-4-5',
       svg: `
         <svg viewBox="0 0 280 180" width="260" height="168" fill="none">
           <rect x="20" y="20" width="240" height="140" stroke="#CFD3DA" stroke-dasharray="4 4"/>
@@ -32,9 +32,9 @@
       id: 1,
       badge: 'HITO 02 // SIGLOS XV – XVI',
       title: 'Renacimiento: Perspectiva Cónica e Ingenios Mecánicos',
-      desc: 'Brunelleschi demostró matemáticamente la perspectiva lineal mediante puntos de fuga. Leonardo da Vinci fusionó la sensibilidad artística con la precisión analítica, inventando la vista en corte y los despieces en explosión para documentar mecanismos, bombas hidráulicas y puentes.',
-      figure: 'Da Vinci, Brunelleschi y Durero',
-      contribution: 'Perspectiva cónica y vista explotada',
+      desc: 'Filippo Brunelleschi demostró matemáticamente la perspectiva lineal mediante puntos de fuga y línea de horizonte. Alberto Durero publicó tratados sobre proyecciones y proporciones, mientras Leonardo da Vinci unió arte e ingeniería inventando la vista en corte y los despieces en explosión para máquinas y puentes.',
+      figure: 'Brunelleschi, Durero y Da Vinci',
+      contribution: 'Perspectiva cónica, sección anatómica y vista explotada',
       caption: 'Construcción de perspectiva cónica con línea de horizonte (LH) y punto de fuga (PF)',
       svg: `
         <svg viewBox="0 0 280 180" width="260" height="168" fill="none">
@@ -53,9 +53,9 @@
       id: 2,
       badge: 'HITO 03 // 1795 – SIGLO XIX',
       title: 'Revolución Industrial: Geometría Descriptiva de Monge',
-      desc: 'Gaspard Monge sistematizó la proyección ortogonal sobre dos planos perpendiculares (vertical y horizontal) abatidos en una misma lámina. Esto permitió medir con exactitud cualquier arista o ángulo verdadero e hizo posible la intercambiabilidad de piezas industriales.',
-      figure: 'Gaspard Monge',
-      contribution: 'Sistema Diédrico y Planos Cianotipo',
+      desc: 'Gaspard Monge sistematizó la proyección ortogonal sobre dos planos perpendiculares (vertical y horizontal) abatidos en una misma lámina. Esto permitió medir con exactitud cualquier arista o ángulo verdadero, impulsando la fabricación de piezas intercambiables y los planos cianotipo en talleres.',
+      figure: 'Gaspard Monge y John Herschel',
+      contribution: 'Sistema Diédrico y reproducción heliográfica',
       caption: 'Abatimiento diédrico: Alzado (PV) y Planta (PH) respecto a la Línea de Tierra (LT)',
       svg: `
         <svg viewBox="0 0 280 180" width="260" height="168" fill="none">
@@ -72,10 +72,31 @@
     },
     {
       id: 3,
-      badge: 'HITO 04 // 1960 – PRESENTE',
+      badge: 'HITO 04 // 1917 – 1950',
+      title: 'Normalización: Comités DIN, ISO y Estándares Universales',
+      desc: 'La producción industrial global exigió un código gráfico único. En 1917 nació el comité alemán DIN (introduciendo la serie de formatos A0–A4 con proporción √2) y en 1947 se fundó ISO. Se unificaron los grosores de línea, los sistemas de proyección Europeo/Americano y las tolerancias dimensionales.',
+      figure: 'Comités DIN (1917) e ISO (1947)',
+      contribution: 'Formatos serie A, alfabeto de líneas y tolerancias ISO',
+      caption: 'Subdivisión proporcional √2 de formatos normalizados DIN/ISO (A0 a A4)',
+      svg: `
+        <svg viewBox="0 0 280 180" width="260" height="168" fill="none">
+          <rect x="30" y="20" width="220" height="140" stroke="#23262B" stroke-width="2" fill="rgba(179,144,71,0.08)"/>
+          <line x1="140" y1="20" x2="140" y2="160" stroke="#4A4F57" stroke-width="1.6"/>
+          <line x1="140" y1="90" x2="250" y2="90" stroke="#4A4F57" stroke-width="1.4"/>
+          <line x1="195" y1="90" x2="195" y2="160" stroke="#8F702E" stroke-width="1.3"/>
+          <line x1="195" y1="125" x2="250" y2="125" stroke="#8F702E" stroke-width="1.2"/>
+          <text x="85" y="95" text-anchor="middle" font-family="JetBrains Mono" font-size="12" fill="#23262B">A1</text>
+          <text x="195" y="60" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#4A4F57">A2</text>
+          <text x="167" y="130" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#8F702E">A3</text>
+          <text x="222" y="112" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#8F702E">A4</text>
+        </svg>`
+    },
+    {
+      id: 4,
+      badge: 'HITO 05 // 1960 – PRESENTE',
       title: 'Era Digital: CAD Paramétrico y Metodología BIM',
-      desc: 'El tablero con regla T y estilógrafo dio paso a estaciones CAD capaces de almacenar modelos vectoriales exactos con capas, bloques y cotas asociativas. Hoy, los sistemas BIM integran geometría 3D con datos de coste, materiales, cálculo estructural y ciclo de vida.',
-      figure: 'Ivan Sutherland y Pioneros CAD',
+      desc: 'Desde Sketchpad (1963) de Ivan Sutherland, el tablero con regla T y estilógrafo dio paso a estaciones CAD capaces de almacenar modelos vectoriales exactos con capas y cotas asociativas. Hoy, los sistemas BIM integran geometría 3D con cálculo estructural, costes y gemelos digitales.',
+      figure: 'Ivan Sutherland y Pioneros CAD/BIM',
       contribution: 'Modelado paramétrico 3D y Gemelos Digitales',
       caption: 'Malla paramétrica con restricciones geométricas y actualización asociativa',
       svg: `
@@ -384,195 +405,220 @@
     },
     {
       id: 'plano-9',
-      category: 'isometrica',
-      categoryLabel: 'Perspectiva Isométrica',
-      title: 'Feria de Dibujo Técnico - Modelo de Plano 1 Final - Vista Principal',
-      scale: 'Lámina N° 001',
-      norm: 'ISO 5456-3',
-      projection: 'Axonometría Isométrica',
-      format: 'A4 Horizontal',
+      category: 'ortogonales',
+      categoryLabel: 'Vistas Ortogonales',
+      title: 'Leva Excéntrica con Chavetero Normalizado',
+      scale: 'Escala 2:1',
+      norm: 'DIN 6885 / ISO 128',
+      projection: 'Sistema Europeo [E]',
+      format: 'A4 Vertical',
       image: null,
-      excerpt: 'Vista principal en perspectiva isométrica de soporte mecánico con brida ranurada, cilindro vertical y nervios de refuerzo.',
-      description: 'Representación tridimensional de una pieza mecánica compuesta por una placa base con taladros de fijación, una abrazadera cilíndrica ranurada a la izquierda y un cuerpo cilíndrico vertical con cuatro rebajes radiales en su cara superior.',
+      excerpt: 'Proyección ortogonal de leva de disco con perfil ovoide acotado mediante centros y chavetero DIN 6885.',
+      description: 'Lámina mecánica de ampliación (2:1) que define la geometría de una leva excéntrica de acero templado, especificando radios de enlace tangenciales, tolerancia del alojamiento H7 y ranura para chaveta paralela.',
       highlights: [
-        'Nervios triangulares de refuerzo que rigidizan ambos cuerpos cilíndricos respecto a la base.',
-        'Abrazadera cilíndrica horizontal con ranura superior de apriete y taladro pasante.',
-        'Cajetín normalizado en formato A4 Horizontal (Unidad Educativa Montepiedra).'
+        'Cotas radiales R34 y R18 desde centros desplazados 22 mm entre sí.',
+        'Chavetero normalizado 8 × 3.3 mm según DIN 6885-A.',
+        'Ejes de simetría y centros en trazo largo y punto dorado.'
       ],
       svg: `
         <svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="270" fill="#FAF8F4"/>
-          <polygon points="72,146 155,102 315,164 218,220" fill="rgba(132,169,85,0.22)" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
-          <path d="M 72 146 L 72 162 L 218 236 L 315 180 L 315 164" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
-          <ellipse cx="262" cy="86" rx="42" ry="24" fill="rgba(132,169,85,0.32)" stroke="#23262B" stroke-width="2"/>
-          <path d="M 220 86 L 220 156 A 42 24 0 0 0 304 156 L 304 86" fill="rgba(132,169,85,0.18)" stroke="#23262B" stroke-width="2"/>
-          <ellipse cx="262" cy="86" rx="22" ry="12" stroke="#4A4F57" stroke-width="1.3" stroke-dasharray="4 3"/>
-          <ellipse cx="122" cy="108" rx="24" ry="28" fill="rgba(132,169,85,0.32)" stroke="#23262B" stroke-width="2"/>
-          <ellipse cx="122" cy="108" rx="10" ry="12" fill="#FAF8F4" stroke="#23262B" stroke-width="1.6"/>
-          <polygon points="175,180 220,104 220,158" fill="rgba(29,78,216,0.12)" stroke="#23262B" stroke-width="1.8"/>
-          <ellipse cx="206" cy="202" rx="10" ry="6" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
-          <text x="20" y="252" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">MODELO #1 // VISTA PRINCIPAL 3D</text>
+          <path d="M 135 58 A 54 54 0 1 0 135 166 L 210 144 A 30 30 0 0 0 210 80 Z" stroke="#23262B" stroke-width="2.2" fill="rgba(179,144,71,0.12)"/>
+          <circle cx="135" cy="112" r="20" stroke="#23262B" stroke-width="1.8" fill="#FAF8F4"/>
+          <rect x="130" y="85" width="10" height="9" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <line x1="65" y1="112" x2="250" y2="112" stroke="#8F702E" stroke-width="1" stroke-dasharray="10 3 2 3"/>
+          <line x1="135" y1="42" x2="135" y2="185" stroke="#8F702E" stroke-width="1" stroke-dasharray="10 3 2 3"/>
+          <line x1="205" y1="68" x2="205" y2="156" stroke="#787E88" stroke-width="1" stroke-dasharray="6 3 2 3"/>
+          <rect x="285" y="58" width="38" height="108" stroke="#23262B" stroke-width="2.2" fill="rgba(74,79,87,0.08)"/>
+          <line x1="285" y1="92" x2="323" y2="92" stroke="#4A4F57" stroke-width="1.3" stroke-dasharray="4 3"/>
+          <line x1="285" y1="132" x2="323" y2="132" stroke="#4A4F57" stroke-width="1.3" stroke-dasharray="4 3"/>
+          <line x1="135" y1="202" x2="205" y2="202" stroke="#8F702E" stroke-width="1.3"/>
+          <text x="170" y="216" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#8F702E">e = 22 mm</text>
+          <text x="304" y="188" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#23262B">ESP. 16</text>
+          <text x="48" y="246" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">DIN 6885-A // Ø24 H7</text>
         </svg>`
     },
     {
       id: 'plano-10',
       category: 'ortogonales',
       categoryLabel: 'Vistas Ortogonales',
-      title: 'Feria de Dibujo Técnico - Modelo de Plano 1 Final - Vistas',
-      scale: 'Lámina N° 001',
-      norm: 'ISO 128-30',
-      projection: 'Vistas Ortogonales + 3D',
-      format: 'A4 Horizontal',
+      title: 'Cercha Metálica Pratt — Detalle de Nudo',
+      scale: 'Escala 1:10',
+      norm: 'UNE-EN 1993',
+      projection: 'Alzado Estructural',
+      format: 'A3 Horizontal',
       image: null,
-      excerpt: 'Proyecciones diédricas completas (alzado, planta y perfil) acotadas en milímetros con líneas ocultas e isometría auxiliar.',
-      description: 'Plano técnico de fabricación que detalla las tres vistas ortogonales del Modelo #1 con cotas lineales, radiales y de diámetro (Ø20, R32, R28, R22.5, longitud total 200 mm), incluyendo aristas ocultas discontinuas y vista isométrica de referencia.',
+      excerpt: 'Detalle constructivo de nudo en celosía metálica con cordón superior, montante, diagonal y cartela atornillada.',
+      description: 'Plano estructural de ingeniería metálica que representa la concurrencia de ejes baricéntricos en una cartela de acero S275JR de 12 mm, con tornillería M20 clase 8.8 dispuesta según gramil normalizado.',
       highlights: [
-        'Acotación completa en azul normalizado para radios, diámetros y distancias entre ejes.',
-        'Líneas de trazo discontinuo que definen los alojamientos internos y taladros pasantes.',
-        'Referencia visual tridimensional integrada junto al cajetín técnico A4.'
+        'Concurrencia exacta de los ejes neutros de cordón, montante y diagonal en el centro del nudo.',
+        'Disposición simétrica de pernos M20 con distancias mínimas al borde.',
+        'Líneas de eje baricéntrico en trazo largo y punto según Eurocódigo 3.'
       ],
       svg: `
         <svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="270" fill="#FAF8F4"/>
-          <path d="M 42 52 H 126 V 134 H 42 Z" stroke="#23262B" stroke-width="1.8" fill="rgba(179,144,71,0.08)"/>
-          <circle cx="96" cy="84" r="22" stroke="#23262B" stroke-width="1.8" fill="#FAF8F4"/>
-          <circle cx="96" cy="84" r="12" stroke="#4A4F57" stroke-width="1.2" stroke-dasharray="4 3"/>
-          <rect x="176" y="42" width="164" height="96" stroke="#23262B" stroke-width="1.8" fill="rgba(8,145,178,0.05)"/>
-          <line x1="274" y1="42" x2="274" y2="138" stroke="#4A4F57" stroke-width="1.3" stroke-dasharray="4 3"/>
-          <line x1="306" y1="42" x2="306" y2="138" stroke="#4A4F57" stroke-width="1.3" stroke-dasharray="4 3"/>
-          <rect x="42" y="168" width="110" height="62" stroke="#23262B" stroke-width="1.8"/>
-          <circle cx="88" cy="192" r="14" stroke="#23262B" stroke-width="1.6"/>
-          <line x1="42" y1="148" x2="126" y2="148" stroke="#4A4F57" stroke-width="1.1"/>
-          <text x="84" y="159" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#4A4F57">200 mm</text>
-          <text x="258" y="159" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#B39047">ALZADO / PERFIL // 152</text>
+          <rect x="36" y="170" width="328" height="28" stroke="#23262B" stroke-width="2" fill="rgba(74,79,87,0.10)"/>
+          <polygon points="135,170 255,170 232,102 162,102" stroke="#23262B" stroke-width="2" fill="rgba(179,144,71,0.18)"/>
+          <rect x="180" y="34" width="32" height="136" stroke="#23262B" stroke-width="1.8" fill="rgba(74,79,87,0.08)"/>
+          <polygon points="88,42 114,42 204,170 178,170" stroke="#23262B" stroke-width="1.8" fill="rgba(74,79,87,0.08)"/>
+          <line x1="20" y1="184" x2="380" y2="184" stroke="#8F702E" stroke-width="1.1" stroke-dasharray="10 3 2 3"/>
+          <line x1="196" y1="24" x2="196" y2="215" stroke="#8F702E" stroke-width="1.1" stroke-dasharray="10 3 2 3"/>
+          <line x1="94" y1="32" x2="212" y2="200" stroke="#8F702E" stroke-width="1.1" stroke-dasharray="10 3 2 3"/>
+          <circle cx="164" cy="184" r="4" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <circle cx="228" cy="184" r="4" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <circle cx="196" cy="126" r="4" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <circle cx="196" cy="148" r="4" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <circle cx="162" cy="126" r="4" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <circle cx="176" cy="146" r="4" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <text x="42" y="242" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">CARTELA e=12mm · S275JR</text>
+          <text x="242" y="242" font-family="JetBrains Mono" font-size="9.5" fill="#8F702E">TORNILLOS M20 (8.8)</text>
         </svg>`
     },
     {
       id: 'plano-11',
       category: 'isometrica',
       categoryLabel: 'Perspectiva Isométrica',
-      title: 'Feria de Dibujo Técnico - Modelo de Plano 2 Final - Vista Principal',
-      scale: 'Lámina N° 001',
-      norm: 'ISO 5456-3',
+      title: 'Isométrico de Tubería Industrial (Piping)',
+      scale: 'Escala 1:20',
+      norm: 'ISO 6412-1',
       projection: 'Axonometría Isométrica',
-      format: 'A4 Horizontal',
+      format: 'A3 Horizontal',
       image: null,
-      excerpt: 'Perspectiva isométrica de escuadra de soporte en L con placa base perforada y doble cubo cilíndrico superior.',
-      description: 'Modelo tridimensional de una ménsula o soporte en escuadra formado por una base rectangular con cuatro taladros de anclaje y una pared vertical perfilada mediante un arco cóncavo que enlaza dos cubos cilíndricos de distinto diámetro.',
+      excerpt: 'Trazado isométrico unifilar de línea de proceso DN100 con codos a 90°, bridas y válvula de compuerta.',
+      description: 'Documento estándar de ingeniería de procesos y plantas industriales. Representa el recorrido tridimensional de una conducción de fluido con cotas de elevación, orientación Norte y simbología normalizada de accesorios.',
       highlights: [
-        'Base horizontal con cuatro perforaciones simétricas para sujeción mediante pernos.',
-        'Transición curva continua entre el cubo superior mayor y el cubo lateral inferior.',
-        'Sombreado volumétrico que facilita la lectura inmediata de planos y cilindros.'
+        'Trazado axial a 30° siguiendo direcciones Norte-Este-Elevación.',
+        'Simbología normalizada de válvula de compuerta y bridas soldadas.',
+        'Indicación de cotas de nivel (EL +1.400 / EL +2.850) y flujo.'
       ],
       svg: `
         <svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="270" fill="#FAF8F4"/>
-          <polygon points="62,174 176,112 288,168 174,230" fill="rgba(179,144,71,0.22)" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
-          <path d="M 62 174 L 62 192 L 174 248 L 288 186 L 288 168" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
-          <path d="M 148 128 L 164 46 L 210 56 L 222 108 L 268 126 L 268 158 L 176 112 Z" fill="rgba(179,144,71,0.26)" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
-          <ellipse cx="182" cy="56" rx="22" ry="26" fill="rgba(179,144,71,0.32)" stroke="#23262B" stroke-width="2"/>
-          <ellipse cx="182" cy="56" rx="11" ry="13" fill="#FAF8F4" stroke="#23262B" stroke-width="1.6"/>
-          <ellipse cx="256" cy="134" rx="16" ry="20" fill="rgba(179,144,71,0.32)" stroke="#23262B" stroke-width="2"/>
-          <ellipse cx="256" cy="134" rx="8" ry="10" fill="#FAF8F4" stroke="#23262B" stroke-width="1.6"/>
-          <text x="20" y="252" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">MODELO #2 // VISTA PRINCIPAL 3D</text>
+          <g stroke="#CFD3DA" stroke-width="0.8" stroke-dasharray="3 3">
+            <line x1="60" y1="220" x2="340" y2="60"/>
+            <line x1="60" y1="60" x2="340" y2="220"/>
+          </g>
+          <polyline points="75,195 165,143 165,68 275,132 330,100" stroke="#23262B" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+          <line x1="112" y1="164" x2="124" y2="182" stroke="#8F702E" stroke-width="2"/>
+          <line x1="118" y1="160" x2="130" y2="178" stroke="#8F702E" stroke-width="2"/>
+          <polygon points="205,91 225,103 225,115 205,103" fill="#FAF8F4" stroke="#8F702E" stroke-width="1.8"/>
+          <polygon points="245,114 225,103 225,115 245,126" fill="#FAF8F4" stroke="#8F702E" stroke-width="1.8"/>
+          <line x1="225" y1="103" x2="225" y2="82" stroke="#8F702E" stroke-width="1.8"/>
+          <line x1="215" y1="82" x2="235" y2="82" stroke="#8F702E" stroke-width="2"/>
+          <text x="65" y="218" font-family="JetBrains Mono" font-size="9" fill="#4A4F57">EL +1.400</text>
+          <text x="174" y="66" font-family="JetBrains Mono" font-size="9" fill="#8F702E">EL +2.850</text>
+          <text x="278" y="152" font-family="JetBrains Mono" font-size="9" fill="#4A4F57">DN100 PN16</text>
+          <g transform="translate(320,38)">
+            <line x1="0" y1="22" x2="22" y2="10" stroke="#23262B" stroke-width="1.6"/>
+            <text x="25" y="12" font-family="JetBrains Mono" font-size="9" fill="#8F702E">N</text>
+          </g>
         </svg>`
     },
     {
       id: 'plano-12',
-      category: 'ortogonales',
-      categoryLabel: 'Vistas Ortogonales',
-      title: 'Feria de Dibujo Técnico - Modelo de Plano 2 - Vistas',
-      scale: 'Lámina N° 002',
-      norm: 'ISO 128-30',
-      projection: 'Vistas Ortogonales + 3D',
+      category: 'isometrica',
+      categoryLabel: 'Perspectiva Isométrica',
+      title: 'Guía Prismática en Cola de Milano',
+      scale: 'Escala 1:1',
+      norm: 'ISO 5456-3',
+      projection: 'Axonometría Isométrica (30°)',
       format: 'A4 Horizontal',
       image: null,
-      excerpt: 'Lámina de vistas ortogonales del soporte en L con acotación integral de diámetros, alturas y vaciado inferior.',
-      description: 'Documentación técnica en sistema ortogonal de la escuadra de soporte (140 × 86 × 118 mm), mostrando con precisión los diámetros Ø50/Ø30 y Ø40/Ø20, el radio de empalme R25, los cuatro taladros Ø10 y el rebaje inferior de 2 mm en la base.',
+      excerpt: 'Bloque deslizante mecanizado con canal en cola de milano a 60° representado en perspectiva isométrica.',
+      description: 'Pieza guía para carro de torno o fresadora. La perspectiva isométrica resalta el vaciado trapecial invertido a 60° y los planos rectificados de apoyo lateral.',
       highlights: [
-        'Perfil lateral que evidencia el rebaje de asiento de 2 mm y espesor de base de 18 mm.',
-        'Líneas ocultas en el alzado y planta para indicar taladros pasantes y aristas interiores.',
-        'Cotas de posición entre centros (50 mm, 56 mm, 110 mm) para mecanizado exacto.'
+        'Trazado de aristas inclinadas fuera de los ejes isométricos mediante coordenadas.',
+        'Ángulo normalizado de cola de milano a 60° respecto a la base.',
+        'Sombreado tonal sutil para distinguir caras frontales, superiores e inclinadas.'
       ],
       svg: `
         <svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="270" fill="#FAF8F4"/>
-          <path d="M 46 132 L 76 46 Q 108 42 114 96 L 154 108 L 154 132 Z" stroke="#23262B" stroke-width="1.8" fill="rgba(179,144,71,0.14)"/>
-          <circle cx="90" cy="64" r="18" stroke="#23262B" stroke-width="1.8" fill="#FAF8F4"/>
-          <circle cx="90" cy="64" r="10" stroke="#23262B" stroke-width="1.4"/>
-          <circle cx="138" cy="108" r="14" stroke="#23262B" stroke-width="1.8" fill="#FAF8F4"/>
-          <circle cx="138" cy="108" r="7" stroke="#23262B" stroke-width="1.4"/>
-          <path d="M 218 44 H 236 V 126 H 294 V 142 H 218 Z" stroke="#23262B" stroke-width="1.8" fill="rgba(179,144,71,0.09)"/>
-          <rect x="46" y="164" width="108" height="62" stroke="#23262B" stroke-width="1.8"/>
-          <circle cx="62" cy="178" r="4" stroke="#23262B" stroke-width="1.4"/>
-          <circle cx="138" cy="178" r="4" stroke="#23262B" stroke-width="1.4"/>
-          <circle cx="62" cy="212" r="4" stroke="#23262B" stroke-width="1.4"/>
-          <circle cx="138" cy="212" r="4" stroke="#23262B" stroke-width="1.4"/>
-          <text x="100" y="246" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#4A4F57">140 × 86 × 118 mm</text>
-          <text x="256" y="160" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#B39047">Ø50 / Ø30 · R25</text>
+          <polygon points="88,136 226,56 312,106 174,186" fill="rgba(179,144,71,0.14)"/>
+          <polygon points="88,136 174,186 174,234 88,184" fill="rgba(35,38,43,0.06)"/>
+          <polygon points="174,186 312,106 312,154 174,234" fill="rgba(35,38,43,0.12)"/>
+          <path d="M 88 184 L 88 136 L 226 56 L 312 106 L 312 154 L 174 234 Z" stroke="#23262B" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M 88 136 L 118 154 L 106 178 L 156 207 L 144 169 L 174 186 L 174 234" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="174" y1="186" x2="312" y2="106" stroke="#23262B" stroke-width="2"/>
+          <line x1="118" y1="154" x2="256" y2="74" stroke="#4A4F57" stroke-width="1.6"/>
+          <line x1="144" y1="169" x2="282" y2="89" stroke="#4A4F57" stroke-width="1.6"/>
+          <line x1="106" y1="178" x2="150" y2="152" stroke="#787E88" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="64" y="246" font-family="JetBrains Mono" font-size="9.5" fill="#8F702E">ÁNGULO GUÍA: 60°</text>
+          <text x="242" y="220" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">RECTIFICADO Ra 0.8</text>
         </svg>`
     },
     {
       id: 'plano-13',
-      category: 'isometrica',
-      categoryLabel: 'Perspectiva Isométrica',
-      title: 'Feria de Dibujo Técnico - Modelo de Plano 3 Final - Vista Principal',
-      scale: 'Lámina N° 003',
-      norm: 'ISO 5456-3',
-      projection: 'Axonometría Isométrica',
+      category: 'cortes',
+      categoryLabel: 'Cortes y Secciones',
+      title: 'Engranaje Cónico — Semicorte Axial',
+      scale: 'Escala 1:1',
+      norm: 'ISO 2203 / ISO 128-40',
+      projection: 'Media Vista – Media Sección',
       format: 'A4 Horizontal',
       image: null,
-      excerpt: 'Vista isométrica principal de brazo soporte con cilindro central pasante, brida posterior en T y orejeta frontal nervada.',
-      description: 'Representación 3D de un soporte mecánico compuesto por un cuerpo cilíndrico central hueco, una placa posterior vertical con dos taladros laterales y nervio horizontal, y una prolongación frontal redondeada con taladro vertical rigidizada mediante cartela triangular.',
+      excerpt: 'Representación convencional de rueda dentada cónica en semicorte con ángulo primitivo, cubo y chavetero.',
+      description: 'Aplicación de la norma ISO 2203 para engranajes: la mitad superior se representa en corte axial con rayado a 45° para mostrar el agujero del eje y el chavetero, mientras la mitad inferior permanece en vista exterior.',
       highlights: [
-        'Cilindro central vertical sobresaliente respecto a las alas de fijación.',
-        'Brida posterior vertical en T con doble perforación lateral para montaje.',
-        'Cartela triangular frontal que refuerza la unión entre el cilindro y la orejeta.'
+        'Semicorte limitado por el eje de simetría longitudinal (trazo largo y punto).',
+        'Cono primitivo indicado con línea fina de trazo largo y punto.',
+        'Dientes sin rayar en la zona de corte por convención normativa.'
       ],
       svg: `
         <svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="270" fill="#FAF8F4"/>
-          <polygon points="74,98 118,74 118,128 74,152" fill="rgba(74,79,87,0.18)" stroke="#23262B" stroke-width="2" stroke-linejoin="round"/>
-          <ellipse cx="196" cy="108" rx="44" ry="26" fill="rgba(74,79,87,0.22)" stroke="#23262B" stroke-width="2"/>
-          <ellipse cx="196" cy="108" rx="26" ry="15" fill="#FAF8F4" stroke="#23262B" stroke-width="1.6"/>
-          <path d="M 152 108 L 152 174 A 44 26 0 0 0 240 174 L 240 108" fill="rgba(74,79,87,0.14)" stroke="#23262B" stroke-width="2"/>
-          <path d="M 236 146 L 316 184 A 24 14 0 0 1 286 212 L 210 174 Z" fill="rgba(74,79,87,0.20)" stroke="#23262B" stroke-width="2"/>
-          <ellipse cx="290" cy="188" rx="12" ry="7" fill="#FAF8F4" stroke="#23262B" stroke-width="1.6"/>
-          <polygon points="236,114 274,166 236,154" fill="rgba(35,38,43,0.12)" stroke="#23262B" stroke-width="1.8"/>
-          <text x="20" y="252" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">MODELO #3 // VISTA PRINCIPAL 3D</text>
+          <defs>
+            <pattern id="hatchGear" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="0" y2="7" stroke="#8F702E" stroke-width="1.1"/>
+            </pattern>
+          </defs>
+          <line x1="40" y1="135" x2="360" y2="135" stroke="#8F702E" stroke-width="1.2" stroke-dasharray="10 3 2 3"/>
+          <polygon points="118,112 180,112 204,56 244,68 228,112 118,112" fill="url(#hatchGear)" stroke="#23262B" stroke-width="2"/>
+          <rect x="118" y="102" width="110" height="10" fill="#FAF8F4" stroke="#23262B" stroke-width="1.5"/>
+          <polygon points="118,135 228,135 244,202 204,214 180,158 118,158" fill="rgba(74,79,87,0.08)" stroke="#23262B" stroke-width="2"/>
+          <line x1="204" y1="56" x2="244" y2="68" stroke="#23262B" stroke-width="2.2"/>
+          <line x1="186" y1="135" x2="246" y2="62" stroke="#8F702E" stroke-width="1.1" stroke-dasharray="6 3 2 3"/>
+          <line x1="186" y1="135" x2="246" y2="208" stroke="#8F702E" stroke-width="1.1" stroke-dasharray="6 3 2 3"/>
+          <text x="58" y="46" font-family="JetBrains Mono" font-size="9.5" fill="#8F702E">CORTE (MITAD SUP.)</text>
+          <text x="58" y="236" font-family="JetBrains Mono" font-size="9.5" fill="#4A4F57">VISTA EXT. (MITAD INF.)</text>
+          <text x="275" y="130" font-family="JetBrains Mono" font-size="9" fill="#23262B">m = 4 · Z = 32</text>
         </svg>`
     },
     {
       id: 'plano-14',
-      category: 'ortogonales',
-      categoryLabel: 'Vistas Ortogonales',
-      title: 'Feria de Dibujo Técnico - Modelo de Plano 3 Final - Vistas',
-      scale: 'Lámina N° 003',
-      norm: 'ISO 128-30',
-      projection: 'Vistas Ortogonales + 3D',
-      format: 'A4 Horizontal',
+      category: 'arquitectonicos',
+      categoryLabel: 'Planos Arquitectónicos',
+      title: 'Puente Arco de Hormigón — Alzado Longitudinal',
+      scale: 'Escala 1:200',
+      norm: 'ISO 128 / Eurocódigo 2',
+      projection: 'Alzado Técnico Acotado',
+      format: 'A2 Horizontal',
       image: null,
-      excerpt: 'Proyecciones ortogonales acotadas del brazo soporte con definición de diámetros concéntricos, nervios y distancia entre ejes.',
-      description: 'Lámina técnica con las tres vistas ortogonales del Modelo #3 acotadas en milímetros: cilindro principal Ø60 exterior y Ø40 interior, distancia entre centros de 60 mm y 75 mm, orejeta R23 con taladro Ø20 y brida posterior con dos taladros Ø16.',
+      excerpt: 'Alzado longitudinal de puente arco de tablero superior con pilas, estribos, luz libre y cotas de rasante.',
+      description: 'Plano de obra civil que define la geometría general de un puente arco parabólico de 64 m de luz libre, indicando niveles de cimentación, flecha del arco, tablero y pendiente de rasante.',
       highlights: [
-        'Cotas principales de altura (60 mm, 45 mm, 15 mm) y espesor de nervios (10 mm).',
-        'Definición completa de concentricidad y radios en la vista en planta.',
-        'Líneas ocultas normalizadas para el cilindro pasante y perforaciones de la brida.'
+        'Luz principal de 64.00 m acotada entre ejes de arranques del arco.',
+        'Cotas de nivel en rasante (+18.50 m) y lámina de agua (+0.00 m).',
+        'Simbología de terreno natural y cimentación profunda en estribos.'
       ],
       svg: `
         <svg viewBox="0 0 400 270" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="270" fill="#FAF8F4"/>
-          <path d="M 38 48 H 154 L 182 96 H 222 V 114 H 38 Z" stroke="#23262B" stroke-width="1.8" fill="rgba(74,79,87,0.10)"/>
-          <rect x="260" y="48" width="64" height="66" stroke="#23262B" stroke-width="1.8" fill="rgba(179,144,71,0.08)"/>
-          <circle cx="276" cy="68" r="7" stroke="#23262B" stroke-width="1.5" fill="#FAF8F4"/>
-          <circle cx="308" cy="68" r="7" stroke="#23262B" stroke-width="1.5" fill="#FAF8F4"/>
-          <rect x="46" y="156" width="54" height="60" stroke="#23262B" stroke-width="1.8"/>
-          <circle cx="132" cy="186" r="30" stroke="#23262B" stroke-width="1.8" fill="#FAF8F4"/>
-          <circle cx="132" cy="186" r="20" stroke="#23262B" stroke-width="1.6"/>
-          <path d="M 162 170 H 210 A 16 16 0 0 1 210 202 H 162" stroke="#23262B" stroke-width="1.8"/>
-          <circle cx="206" cy="186" r="8" stroke="#23262B" stroke-width="1.5"/>
-          <text x="132" y="246" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#4A4F57">Ø60 / Ø40 · R23 · Ø20</text>
-          <text x="292" y="136" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#B39047">2×Ø16</text>
+          <line x1="24" y1="84" x2="376" y2="84" stroke="#23262B" stroke-width="3"/>
+          <line x1="24" y1="94" x2="376" y2="94" stroke="#23262B" stroke-width="1.6"/>
+          <path d="M 88 192 Q 200 94 312 192" stroke="#23262B" stroke-width="4" fill="none"/>
+          <path d="M 88 202 Q 200 108 312 202" stroke="#4A4F57" stroke-width="1.8" fill="none"/>
+          <line x1="126" y1="94" x2="126" y2="154" stroke="#4A4F57" stroke-width="2.2"/>
+          <line x1="162" y1="94" x2="162" y2="134" stroke="#4A4F57" stroke-width="2.2"/>
+          <line x1="238" y1="94" x2="238" y2="134" stroke="#4A4F57" stroke-width="2.2"/>
+          <line x1="274" y1="94" x2="274" y2="154" stroke="#4A4F57" stroke-width="2.2"/>
+          <rect x="64" y="84" width="24" height="122" fill="rgba(74,79,87,0.14)" stroke="#23262B" stroke-width="1.8"/>
+          <rect x="312" y="84" width="24" height="122" fill="rgba(74,79,87,0.14)" stroke="#23262B" stroke-width="1.8"/>
+          <line x1="24" y1="206" x2="376" y2="206" stroke="#8F702E" stroke-width="1.3" stroke-dasharray="8 3"/>
+          <line x1="88" y1="232" x2="312" y2="232" stroke="#8F702E" stroke-width="1.3"/>
+          <text x="200" y="246" text-anchor="middle" font-family="JetBrains Mono" font-size="9.5" fill="#8F702E">LUZ LIBRE = 64.00 m</text>
+          <text x="200" y="68" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#23262B">RASANTE +18.50 m</text>
         </svg>`
     }
   ];
@@ -891,8 +937,8 @@
 
   function scopeModalSvgIds(svgMarkup) {
     return svgMarkup
-      .replace(/id="(hatch45|hatchShaft|concrete|brick)"/g, 'id="modal-$1"')
-      .replace(/url\(#(hatch45|hatchShaft|concrete|brick)\)/g, 'url(#modal-$1)');
+      .replace(/id="(hatch45|hatchShaft|hatchGear|concrete|brick)"/g, 'id="modal-$1"')
+      .replace(/url\(#(hatch45|hatchShaft|hatchGear|concrete|brick)\)/g, 'url(#modal-$1)');
   }
 
   function renderGallery(filter) {
