@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TRAZO.DT — Portal educativo de Dibujo Técnico bajo normas ISO 128, DIN 199 y UNE-EN ISO 5457: geometría, historia, láminas técnicas y aplicaciones industriales.">
+  <meta name="keywords" content="dibujo técnico, ISO 128, DIN 199, UNE-EN ISO 5457, proyección diédrica, perspectiva isométrica, CAD, BIM, TRAZO.DT">
+  <title>TRAZO.DT — Dibujo Técnico e Ingeniería Gráfica</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos-principales.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand" aria-label="Inicio — Trazo Dibujo Técnico">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect x="2" y="2" width="32" height="32" stroke="#23262B" stroke-width="1.6"/>
+            <path d="M8 28L28 8M8 28H24M8 28V12" stroke="#B39047" stroke-width="2" stroke-linecap="square"/>
+            <circle cx="28" cy="8" r="2.2" fill="#23262B"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">TRAZO<span class="brand__dot">.</span>DT</span>
+          <span class="brand__meta font-mono">ISO 128 // INGENIERÍA GRÁFICA</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link is-active"><span class="nav-num font-mono">01</span> Inicio</a></li>
+          <li><a href="historia.html" class="nav-link"><span class="nav-num font-mono">02</span> Historia</a></li>
+          <li><a href="galeria.html" class="nav-link"><span class="nav-num font-mono">03</span> Galería</a></li>
+          <li><a href="aplicaciones.html" class="nav-link"><span class="nav-num font-mono">04</span> Aplicaciones</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Navegación móvil">
+        <ul class="mobile-menu__list">
+          <li><a href="index.html" class="mobile-link is-active"><span class="font-mono">01 //</span> Inicio</a></li>
+          <li><a href="historia.html" class="mobile-link"><span class="font-mono">02 //</span> Historia</a></li>
+          <li><a href="galeria.html" class="mobile-link"><span class="font-mono">03 //</span> Galería de Planos</a></li>
+          <li><a href="aplicaciones.html" class="mobile-link"><span class="font-mono">04 //</span> Aplicaciones Industriales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- LÁMINA PRINCIPAL / HERO -->
+    <section id="inicio" class="hero section">
+      <div class="container">
+        <div class="sheet-frame">
+          <div class="sheet-frame__bar font-mono" aria-hidden="true">
+            <span>FORMATO UNE-EN ISO 5457</span>
+            <span>ESCALA 1:1 &middot; SISTEMA EUROPEO [E]</span>
+          </div>
+
+          <div class="hero__grid">
+            <div class="hero__content reveal">
+              <div class="tech-tag">
+                <span class="tech-tag__dot" aria-hidden="true"></span>
+                NORMA ISO 128 &middot; DIN 199
+              </div>
+
+              <h1 class="hero__title">
+                La precisión hecha <span class="hero__accent">lenguaje universal</span> de la ingeniería.
+              </h1>
+
+              <p class="hero__subtitle">
+                Del trazo con escuadra al modelado paramétrico: explora la evolución histórica, las láminas normalizadas y las aplicaciones reales del dibujo técnico.
+              </p>
+
+              <div class="hero__cta">
+                <a href="galeria.html" class="btn btn--primary">
+                  <span>Explorar Galería</span>
+                  <span class="btn__tag font-mono">03 &rarr;</span>
+                </a>
+                <a href="historia.html" class="btn btn--secondary">
+                  <span>Recorrido Histórico</span>
+                  <span class="btn__tag font-mono">02 &rarr;</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Tablero Interactivo Dual -->
+            <div class="hero__visual reveal" data-delay="80">
+              <div class="drafting-board" id="draftingBoard">
+                <div class="drafting-board__header font-mono">
+                  <div class="drafting-board__title-row">
+                    <span>LÁMINA 00 // TABLERO DE PRECISIÓN</span>
+                    <button type="button" class="mini-toggle" id="boardCollapseBtn" aria-expanded="true" aria-controls="draftingBoardBody">
+                      Ocultar tablero
+                    </button>
+                  </div>
+                  <div class="drafting-controls" role="group" aria-label="Controles del tablero de precisión">
+                    <button type="button" class="mini-toggle is-active" id="modeSvgBtn" aria-pressed="true">Trazado SVG</button>
+                    <button type="button" class="mini-toggle" id="modeImgBtn" aria-pressed="false">Lámina Studio</button>
+                    <button type="button" class="mini-toggle is-active" id="toggleConstructionBtn" aria-pressed="true">Aux.</button>
+                    <button type="button" class="mini-toggle is-active" id="toggleDimensionsBtn" aria-pressed="true">Cotas</button>
+                    <button type="button" class="mini-toggle" id="replayDrawBtn" title="Volver a trazar dibujo" aria-label="Volver a trazar dibujo">&#8635;</button>
+                  </div>
+                </div>
+
+                <div class="drafting-board__body" id="draftingBoardBody">
+                  <div class="drafting-board__canvas">
+                    <svg id="heroSvg" class="hero-svg" viewBox="0 0 560 420" role="img" aria-labelledby="heroSvgTitle heroSvgDesc">
+                      <title id="heroSvgTitle">Tablero de precisión: proyección isométrica de pieza mecánica escalonada</title>
+                      <desc id="heroSvgDesc">Sistema isométrico con ejes a 120 grados entre sí: eje Z vertical a 90 grados, eje X a 30 grados y eje Y a 30 grados. Incluye cotas principales de 120.0, 90.0 y 75.0 milímetros, y un taladro con cota diámetro 42 milímetros con ajuste H7.</desc>
+                      <defs>
+                        <pattern id="microGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                          <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#787E88" stroke-opacity="0.14" stroke-width="0.6"/>
+                        </pattern>
+                        <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                          <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#8F702E"/>
+                        </marker>
+                        <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                          <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#4A4F57"/>
+                        </marker>
+                      </defs>
+
+                      <rect width="560" height="420" fill="url(#microGrid)"/>
+
+                      <!-- Ejes isométricos -->
+                      <g class="svg-axes" stroke="#787E88" stroke-width="1">
+                        <line x1="280" y1="24" x2="280" y2="388" stroke-dasharray="6 4"/>
+                        <line x1="65" y1="358" x2="495" y2="110" stroke-dasharray="6 4"/>
+                        <line x1="495" y1="358" x2="65" y2="110" stroke-dasharray="6 4"/>
+                        <rect x="286" y="24" width="46" height="18" rx="2" fill="#FAF8F4" stroke="#CFD3DA" stroke-width="0.8"/>
+                        <text x="309" y="37" text-anchor="middle" class="svg-label" fill="#23262B">Z (90°)</text>
+                        <rect x="450" y="92" width="46" height="18" rx="2" fill="#FAF8F4" stroke="#CFD3DA" stroke-width="0.8"/>
+                        <text x="473" y="105" text-anchor="middle" class="svg-label" fill="#23262B">X (30°)</text>
+                        <rect x="52" y="92" width="46" height="18" rx="2" fill="#FAF8F4" stroke="#CFD3DA" stroke-width="0.8"/>
+                        <text x="75" y="105" text-anchor="middle" class="svg-label" fill="#23262B">Y (30°)</text>
+                      </g>
+
+                      <!-- Líneas auxiliares de construcción -->
+                      <g id="constructionGroup" class="svg-construction" stroke="#B39047" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 4" fill="none">
+                        <polygon points="280,74 418,154 280,234 142,154"/>
+                        <line x1="142" y1="154" x2="142" y2="282"/>
+                        <line x1="418" y1="154" x2="418" y2="282"/>
+                        <line x1="280" y1="234" x2="280" y2="362"/>
+                        <polyline points="142,282 280,362 418,282"/>
+                        <ellipse cx="280" cy="137" rx="54" ry="31" stroke="#8F702E" stroke-opacity="0.55"/>
+                      </g>
+
+                      <!-- Sólido principal -->
+                      <g id="solidGroup" class="svg-solid" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="280,74 418,154 352,192 214,112" fill="#B39047" fill-opacity="0.14"/>
+                        <polygon points="142,206 214,164 280,202 280,362 142,282" fill="#23262B" fill-opacity="0.06"/>
+                        <polygon points="280,234 418,154 418,282 280,362" fill="#23262B" fill-opacity="0.12"/>
+
+                        <path class="draw-line" d="M 142 282 L 142 206 L 214 164 L 214 112 L 280 74 L 418 154 L 418 282 L 280 362 Z" stroke="#23262B" stroke-width="2.4"/>
+                        <path class="draw-line draw-line--d2" d="M 214 112 L 352 192 L 418 154" stroke="#23262B" stroke-width="2.1"/>
+                        <path class="draw-line draw-line--d2" d="M 142 206 L 280 286 L 280 362" stroke="#23262B" stroke-width="2.1"/>
+                        <path class="draw-line draw-line--d3" d="M 280 286 L 352 244 L 352 192" stroke="#23262B" stroke-width="2.1"/>
+                        <path class="draw-line draw-line--d3" d="M 214 164 L 352 244" stroke="#4A4F57" stroke-width="1.8"/>
+                        <ellipse class="draw-line draw-line--d4" cx="316" cy="133" rx="34" ry="19.5" stroke="#8F702E" stroke-width="2.2"/>
+                        <path class="draw-line draw-line--d4" d="M 326 335 L 326 259 L 372 232 L 372 308" stroke="#4A4F57" stroke-width="1.8"/>
+
+                        <!-- Escuadra discreta -->
+                        <g transform="translate(26, 295)" opacity="0.94">
+                          <polygon points="0,105 110,105 0,25" fill="#FAF8F4" stroke="#4A4F57" stroke-width="1.5"/>
+                          <polygon points="18,90 68,90 18,54" fill="#FFFFFF" stroke="#B39047" stroke-width="1.1"/>
+                          <text x="8" y="100" class="svg-label-sm" fill="#8F702E">30°</text>
+                        </g>
+                      </g>
+
+                      <!-- Acotación técnica -->
+                      <g id="dimensionsGroup" class="svg-dimensions">
+                        <line x1="280" y1="374" x2="418" y2="294" stroke="#8F702E" stroke-width="1.4" marker-start="url(#arrowGold)" marker-end="url(#arrowGold)"/>
+                        <rect x="330" y="326" width="44" height="18" rx="2" fill="#FFFFFF" stroke="#B39047" stroke-width="0.9"/>
+                        <text x="352" y="339" text-anchor="middle" class="svg-dim" fill="#8F702E">120.0</text>
+
+                        <line x1="142" y1="294" x2="280" y2="374" stroke="#4A4F57" stroke-width="1.4" marker-start="url(#arrowGray)" marker-end="url(#arrowGray)"/>
+                        <rect x="184" y="326" width="44" height="18" rx="2" fill="#FFFFFF" stroke="#787E88" stroke-width="0.9"/>
+                        <text x="206" y="339" text-anchor="middle" class="svg-dim" fill="#23262B">90.0</text>
+
+                        <line x1="448" y1="154" x2="448" y2="282" stroke="#4A4F57" stroke-width="1.4" marker-start="url(#arrowGray)" marker-end="url(#arrowGray)"/>
+                        <rect x="454" y="209" width="44" height="18" rx="2" fill="#FFFFFF" stroke="#787E88" stroke-width="0.9"/>
+                        <text x="476" y="222" text-anchor="middle" class="svg-dim" fill="#23262B">75.0</text>
+
+                        <polyline points="336,120 388,74 468,74" fill="none" stroke="#8F702E" stroke-width="1.3"/>
+                        <circle cx="336" cy="120" r="2.8" fill="#8F702E"/>
+                        <rect x="390" y="55" width="60" height="17" rx="2" fill="#FFFFFF" stroke="#B39047" stroke-width="0.8"/>
+                        <text x="420" y="67" text-anchor="middle" class="svg-dim" fill="#8F702E" aria-label="Diámetro 42 con ajuste H7">Ø 42 H7</text>
+                      </g>
+                    </svg>
+
+                    <div class="hero-artwork-wrap" id="heroArtworkWrap" hidden>
+                      <img src="assets/imagenes/portada-tablero-isometrico.jpg" alt="Tablero de dibujo técnico con proyección isométrica e instrumentos de precisión">
+                    </div>
+                  </div>
+
+                  <dl class="drafting-board__specs font-mono" aria-label="Especificaciones técnicas del tablero">
+                    <div class="spec-item">
+                      <dt>PROYECCIÓN</dt>
+                      <dd>Diédrica / Isométrica</dd>
+                    </div>
+                    <div class="spec-item">
+                      <dt>TOLERANCIA BASE</dt>
+                      <dd>&plusmn; 0.05 mm</dd>
+                    </div>
+                    <div class="spec-item">
+                      <dt>FORMATO</dt>
+                      <dd>UNE-EN ISO 5457</dd>
+                    </div>
+                  </dl>
+
+                  <div class="drafting-board__footer font-mono">
+                    <span>SISTEMA: ISOMÉTRICO (120° / 120° / 120°)</span>
+                    <span class="text-gold">UNIDADES: mm</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resumen de Alcance -->
+        <div class="metrics-strip reveal" aria-label="Resumen del portal">
+          <div class="metric-box">
+            <span class="metric-box__val">4 Módulos</span>
+            <span class="metric-box__label font-mono">Estructura formativa</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-box__val">14 Láminas</span>
+            <span class="metric-box__label font-mono">Planos HD y esquemas SVG</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-box__val">5 Disciplinas</span>
+            <span class="metric-box__label font-mono">Sectores industriales</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-box__val">ISO / DIN</span>
+            <span class="metric-box__label font-mono">Normalización vigente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUNDAMENTOS DEL DIBUJO TÉCNICO -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag font-mono">FUNDAMENTOS // TRES EJES RECTORES</span>
+          <h2 class="section-header__title">Principios del Dibujo Técnico</h2>
+          <p class="section-header__desc">
+            Toda documentación gráfica de ingeniería se sustenta en tres pilares complementarios que aseguran exactitud y lectura universal.
+          </p>
+        </header>
+
+        <div class="pillars">
+          <article class="pillar-card reveal">
+            <span class="pillar-card__cota font-mono">TOL &plusmn;0.01</span>
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>
+                <circle cx="12" cy="12" r="2.2" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">PILAR 01</span>
+            <h3 class="pillar-card__title">Precisión Geométrica</h3>
+            <p>Cada línea, arco y cota define dimensiones verificables y tolerancias exactas entre diseño y fabricación.</p>
+          </article>
+
+          <article class="pillar-card reveal" data-delay="60">
+            <span class="pillar-card__cota font-mono">ISO / DIN</span>
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="4" width="18" height="16" rx="1"/>
+                <path d="M3 10h18M9 10v10M13 14h5M13 17h3" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">PILAR 02</span>
+            <h3 class="pillar-card__title">Normalización</h3>
+            <p>Convenciones internacionales de grosores de línea, formatos, escalas y simbología comprensibles en cualquier taller.</p>
+          </article>
+
+          <article class="pillar-card reveal" data-delay="120">
+            <span class="pillar-card__cota font-mono">3D &rarr; 2D</span>
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
+                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke="#B39047"/>
+              </svg>
+            </div>
+            <span class="pillar-card__code font-mono">PILAR 03</span>
+            <h3 class="pillar-card__title">Representación Espacial</h3>
+            <p>Proyección de volúmenes tridimensionales sobre el plano mediante vistas diédricas, cortes y axonometrías.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECORRIDO DEL PORTAL -->
+    <section class="section section--tinted">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag font-mono">ARQUITECTURA DEL PORTAL // MÓDULOS</span>
+          <h2 class="section-header__title">Explora cada área especializada</h2>
+          <p class="section-header__desc">
+            Accede directamente a la evolución histórica, al archivo técnico de láminas o al análisis por disciplina industrial.
+          </p>
+        </header>
+
+        <div class="module-cards">
+          <a href="historia.html" class="module-card reveal">
+            <div class="module-card__img">
+              <img src="assets/imagenes/historia-evolucion-dibujo.jpg" alt="Evolución histórica del dibujo técnico desde la antigüedad hasta el CAD 3D">
+              <span class="module-card__num font-mono">MÓDULO 02</span>
+            </div>
+            <div class="module-card__body">
+              <h3 class="module-card__title">Historia del Dibujo Técnico</h3>
+              <p>Línea de tiempo interactiva desde la geometría euclidiana y Leonardo da Vinci hasta Gaspard Monge y la era BIM.</p>
+              <span class="module-card__link">ABRIR HISTORIA &rarr;</span>
+            </div>
+          </a>
+
+          <a href="galeria.html" class="module-card reveal" data-delay="60">
+            <div class="module-card__img">
+              <img src="assets/imagenes/plano-arquitectura-planta-estudio.jpg" alt="Plano arquitectónico de planta con ejes y cotas">
+              <span class="module-card__num font-mono">MÓDULO 03</span>
+            </div>
+            <div class="module-card__body">
+              <h3 class="module-card__title">Galería de Planos y Técnicas</h3>
+              <p>Archivo filtrable con vistas ortogonales, cortes, isometrías, alfabeto de líneas ISO 128-20 y visor ampliado.</p>
+              <span class="module-card__link">ABRIR GALERÍA &rarr;</span>
+            </div>
+          </a>
+
+          <a href="aplicaciones.html" class="module-card reveal" data-delay="120">
+            <div class="module-card__img">
+              <img src="assets/imagenes/aplicaciones-ingenieria-multidisciplinar.jpg" alt="Aplicaciones multidisciplinares en BIM, mecánica, topografía y electrónica">
+              <span class="module-card__num font-mono">MÓDULO 04</span>
+            </div>
+            <div class="module-card__body">
+              <h3 class="module-card__title">Aplicaciones Industriales</h3>
+              <p>Documentación, escalas y estándares en Arquitectura, Mecánica, Ingeniería Civil, Electrónica y Diseño de Producto.</p>
+              <span class="module-card__link">ABRIR APLICACIONES &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__quote-bar">
+        <span class="footer__quote-tag font-mono">CITA // GEOMETRÍA DESCRIPTIVA</span>
+        <blockquote class="footer__quote">
+          “El dibujo técnico tiene por objeto representar con exactitud sobre una hoja de dos dimensiones los objetos que tienen tres y que son susceptibles de una definición rigurosa.”
+          <cite>— Gaspard Monge (1746–1818)</cite>
+        </blockquote>
+      </div>
+
+      <div class="footer__titleblock">
+        <div>
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+                <rect x="2" y="2" width="32" height="32" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 28L28 8M8 28H24M8 28V12" stroke="#D8C38E" stroke-width="1.8"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">TRAZO<span class="brand__dot">.</span>DT</span>
+              <span class="brand__meta font-mono">PORTAL EDUCATIVO DE DIBUJO TÉCNICO</span>
+            </span>
+          </div>
+          <p class="footer__desc">Recurso formativo sobre representación gráfica, normalización industrial, geometría descriptiva y diseño técnico.</p>
+        </div>
+
+        <div>
+          <span class="tb-label font-mono">MÓDULOS DEL PORTAL</span>
+          <ul class="footer__links">
+            <li><a href="index.html">01. Inicio y Fundamentos</a></li>
+            <li><a href="historia.html">02. Historia del Dibujo</a></li>
+            <li><a href="galeria.html">03. Galería de Planos</a></li>
+            <li><a href="aplicaciones.html">04. Aplicaciones Reales</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="tb-label font-mono">NORMAS DE REFERENCIA</span>
+          <ul class="footer__specs font-mono">
+            <li>ISO 128 — Principios de representación</li>
+            <li>ISO 5457 — Formatos y casilleros</li>
+            <li>ISO 5456 — Métodos de proyección</li>
+            <li>DIN 199 / UNE 1-032 — Documentación</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom font-mono">
+        <span>&copy; 2026 TRAZO.DT &mdash; INGENIERÍA GRÁFICA</span>
+        <span class="footer__author">Autor: Macías Lino</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/aplicacion.js"></script>
+</body>
+</html>
